@@ -1,5 +1,7 @@
 # 许可校验器：模型想出来的流程，得先过这道闸
 
+[![tests](https://github.com/McKayDai-MKD/agent-permission-guard/actions/workflows/tests.yml/badge.svg)](https://github.com/McKayDai-MKD/agent-permission-guard/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/McKayDai-MKD/agent-permission-guard/blob/main/pyproject.toml) [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://github.com/McKayDai-MKD/agent-permission-guard) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/McKayDai-MKD/agent-permission-guard/blob/main/LICENSE)
+
 约 280 行，零第三方依赖。**它不执行任何东西**，只回答一个问题：
 
 > 这份由模型生成的流程，能不能执行？
